@@ -591,6 +591,382 @@ const LS_STARTER = [
     { prompt: "Describe what Thomas did this morning, using the passé composé.", tip: "Il est monté… / il a mis… / il a allumé… / il a ouvert…", sample: "Ce matin, Thomas est monté sur le toit d'une école. Il a mis sa combinaison et il a allumé son enfumoir. Ensuite, il a ouvert la ruche et il a observé les abeilles. Plus tard, une classe est venue voir la ruche." },
     { prompt: "Suggest three concrete things your town could do to help pollinators. Use 2 saved words.", tip: "D'abord, la ville pourrait… / Ensuite… / Enfin…", sample: "D'abord, la ville pourrait planter des fleurs mellifères dans les parcs. Ensuite, elle pourrait arrêter complètement les pesticides. Enfin, elle pourrait organiser des ateliers dans les écoles pour expliquer le rôle des abeilles." }
   ]
+},
+{
+  id: "ls-a2-petitdej", level: "A2", source: "youtube", sourceName: "Easy French",
+  sourceUrl: "https://www.youtube.com/results?search_query=Easy+French",
+  title: "Qu'est-ce que vous mangez le matin ?", titleEn: "What do you eat in the morning?", wps: 1.9,
+  summary: "Street-interview style: a presenter asks people in a French town what they eat for breakfast.",
+  vocab: { "passants": "passers-by", "tartine": "slice of bread with butter/jam", "céréales": "cereal", "yaourt": "yoghurt", "jus": "juice", "faim": "hunger (avoir faim = be hungry)", "régime": "diet", "salé": "savoury / salty", "sucré": "sweet", "pressé": "in a hurry", "œufs": "eggs", "boulangerie": "bakery", "tasse": "cup", "habitude": "habit" },
+  lines: [
+    ["Bonjour à tous ! Aujourd'hui, je suis dans la rue et je pose une question simple aux passants.", "Hello everyone! Today I'm in the street and I'm asking passers-by a simple question."],
+    ["Qu'est-ce que vous mangez le matin ? Allez, on y va !", "What do you eat in the morning? Come on, let's go!", "On y va ! = Let's go!"],
+    ["Bonjour madame, vous avez deux minutes ? — Oui, bien sûr.", "Hello madam, have you got two minutes? — Yes, of course."],
+    ["Qu'est-ce que vous prenez au petit-déjeuner ? — Moi, je prends un café et une tartine avec du beurre.", "What do you have for breakfast? — Me, I have a coffee and a slice of bread with butter.", "prendre is used for food and drinks: je prends un café."],
+    ["Tous les jours ? — Oui, c'est mon habitude depuis vingt ans !", "Every day? — Yes, it's been my habit for twenty years!"],
+    ["Merci beaucoup ! Bonne journée. — Bonne journée à vous !", "Thank you very much! Have a nice day. — You too!", "Bonne journée à vous = the same to you."],
+    ["Et toi, qu'est-ce que tu manges le matin ? — Rien ! Je n'ai pas faim le matin.", "And you, what do you eat in the morning? — Nothing! I'm not hungry in the morning.", "avoir faim = to be hungry (with avoir, not être)."],
+    ["Rien du tout ? — Non, je bois juste un grand verre d'eau. Je mange à midi.", "Nothing at all? — No, I just drink a big glass of water. I eat at lunchtime."],
+    ["Et vous, monsieur ? — Moi, je mange des céréales avec du lait, et un yaourt.", "And you, sir? — I eat cereal with milk, and a yoghurt."],
+    ["Pas de café ? — Non, je préfère le thé. Je bois deux tasses de thé vert.", "No coffee? — No, I prefer tea. I drink two cups of green tea.", "After a negation: pas de café (not pas du café)."],
+    ["Bonjour ! Vous êtes pressés ? — Un peu, on va au travail, mais on peut répondre.", "Hello! Are you in a hurry? — A bit, we're going to work, but we can answer."],
+    ["Le matin, nous achetons des croissants à la boulangerie, à côté de la gare.", "In the morning, we buy croissants at the bakery next to the station."],
+    ["Tous les jours, des croissants ? — Non, seulement le vendredi. C'est notre petit plaisir !", "Croissants every day? — No, only on Fridays. It's our little treat!"],
+    ["Les autres jours, on mange du pain complet avec de la confiture.", "The other days, we eat wholemeal bread with jam."],
+    ["Merci ! Et vous, jeune homme ? — Moi, je fais du sport le matin, donc je mange beaucoup.", "Thanks! And you, young man? — I do sport in the morning, so I eat a lot."],
+    ["Je prends des œufs, du fromage, une banane et un grand jus d'orange.", "I have eggs, cheese, a banana and a big orange juice."],
+    ["C'est un petit-déjeuner salé, comme en Angleterre ! — Oui, je n'aime pas trop le sucré.", "It's a savoury breakfast, like in England! — Yes, I don't really like sweet things."],
+    ["Alors, qu'est-ce qu'on a appris aujourd'hui ?", "So, what have we learned today?"],
+    ["En France, le petit-déjeuner est souvent sucré : du pain, du beurre, de la confiture, des croissants.", "In France, breakfast is often sweet: bread, butter, jam, croissants."],
+    ["Mais tout le monde a ses habitudes, et certaines personnes ne mangent rien du tout !", "But everyone has their habits, and some people eat nothing at all!"],
+    ["Et vous, qu'est-ce que vous mangez le matin ? Écrivez-le en français dans les commentaires.", "And you, what do you eat in the morning? Write it in French in the comments."],
+    ["Merci d'avoir regardé, et à la semaine prochaine !", "Thanks for watching, and see you next week!"]
+  ],
+  quiz: [
+    { type: "mc", q: "What does the first woman have for breakfast?", options: ["A coffee and bread with butter", "Cereal and a yoghurt", "Nothing at all"], answer: 0, ref: "une tartine avec du beurre", explain: "« je prends un café et une tartine avec du beurre »." },
+    { type: "tf", q: "The second person is very hungry in the morning.", answer: false, ref: "Je n'ai pas faim", explain: "« Je n'ai pas faim le matin » — she only drinks water." },
+    { type: "mc", q: "What does the man with the cereal drink?", options: ["Green tea", "Coffee", "Orange juice"], answer: 0, ref: "thé vert", explain: "« Je bois deux tasses de thé vert »." },
+    { type: "mc", q: "When does the couple buy croissants?", options: ["Only on Fridays", "Every day", "At the weekend"], answer: 0, ref: "seulement le vendredi", explain: "« Non, seulement le vendredi. C'est notre petit plaisir ! »" },
+    { type: "tf", q: "The young man eats a savoury breakfast because he does sport.", answer: true, ref: "je fais du sport", explain: "He does sport in the morning and eats eggs, cheese… « un petit-déjeuner salé »." }
+  ],
+  dictation: [
+    { ref: "c'est mon habitude", blanks: ["habitude", "vingt"] },
+    { ref: "Je n'ai pas faim le matin", blanks: ["faim"] },
+    { ref: "des croissants à la boulangerie", blanks: ["achetons", "boulangerie"] }
+  ],
+  speaking: [
+    { prompt: "Answer the presenter's question: what do you eat and drink in the morning?", tip: "Le matin, je prends… / je bois… / je mange… / je n'aime pas…", sample: "Le matin, je prends un thé et deux tartines avec du miel. Je n'aime pas le café. Le week-end, je mange aussi des œufs, parce que j'ai plus de temps." },
+    { prompt: "Tell what the people in the video eat (3–4 sentences, il/elle/ils).", tip: "La première dame prend… / Un monsieur mange… / Un couple achète…", sample: "La première dame prend un café et une tartine. Une jeune femme ne mange rien : elle n'a pas faim. Un couple achète des croissants le vendredi. Un jeune homme mange des œufs et du fromage." },
+    { prompt: "Describe what you ate yesterday morning, using the passé composé and 2 saved words.", tip: "Hier matin, j'ai mangé… / j'ai bu… / je n'ai pas pris…", sample: "Hier matin, j'ai bu un grand jus d'orange et j'ai mangé un yaourt. Je n'ai pas pris de café, parce que j'étais pressé. À midi, j'avais très faim !" }
+  ]
+},
+{
+  id: "ls-a2-train", level: "A2", source: "podcast", sourceName: "Coffee Break French",
+  sourceUrl: "https://podcasts.apple.com/podcast/id263170419",
+  title: "Un billet pour Lyon, s'il vous plaît", titleEn: "A ticket to Lyon, please", wps: 1.8,
+  summary: "A short lesson around a dialogue at the train station: buying a ticket, times, platforms and a delay.",
+  vocab: { "billet": "ticket", "aller simple": "one-way ticket", "aller-retour": "return ticket", "guichet": "ticket office / counter", "quai": "platform", "voie": "track / platform", "retard": "delay", "départ": "departure", "arrivée": "arrival", "réduction": "discount", "carte": "card", "composter": "to validate (a ticket)", "correspondance": "connection" },
+  lines: [
+    ["Bonjour et bienvenue ! Dans cette leçon, nous allons à la gare.", "Hello and welcome! In this lesson, we're going to the station."],
+    ["Nous allons écouter un dialogue entre Thomas et une employée au guichet.", "We're going to listen to a dialogue between Thomas and an employee at the ticket office."],
+    ["Écoutez bien, et ensuite on explique les mots importants.", "Listen carefully, and then we'll explain the important words."],
+    ["Bonjour madame. Je voudrais un billet pour Lyon, s'il vous plaît.", "Hello madam. I'd like a ticket to Lyon, please.", "Je voudrais = I would like. The polite way to ask for something."],
+    ["Oui, monsieur. Un aller simple ou un aller-retour ?", "Yes, sir. A one-way or a return ticket?"],
+    ["Un aller-retour. Je pars demain matin et je reviens dimanche soir.", "A return. I'm leaving tomorrow morning and coming back on Sunday evening."],
+    ["Il y a un train à huit heures douze et un autre à neuf heures quarante.", "There's a train at 8:12 and another at 9:40."],
+    ["Le train de huit heures douze, c'est parfait. Il arrive à quelle heure ?", "The 8:12 train is perfect. What time does it arrive?"],
+    ["Il arrive à Lyon à dix heures vingt-cinq. C'est un train direct.", "It arrives in Lyon at 10:25. It's a direct train.", "direct = no change of train (no correspondance)."],
+    ["Vous avez une carte de réduction ? — Oui, j'ai la carte jeune.", "Do you have a discount card? — Yes, I have the young person's card."],
+    ["Alors, ça fait cinquante-huit euros, s'il vous plaît.", "So that's fifty-eight euros, please.", "Ça fait… = that comes to… (for prices)."],
+    ["Je peux payer par carte ? — Bien sûr. Voici votre billet. Bon voyage !", "Can I pay by card? — Of course. Here's your ticket. Have a good trip!"],
+    ["Voilà ! Maintenant, regardons les mots importants.", "There we go! Now let's look at the important words."],
+    ["Un aller simple, c'est un billet pour aller seulement. Un aller-retour, c'est pour aller et revenir.", "A one-way ticket is a ticket only to go. A return is to go and come back."],
+    ["Le guichet, c'est l'endroit où on achète les billets. Aujourd'hui, beaucoup de gens les achètent sur internet.", "The guichet is the place where you buy tickets. Today, lots of people buy them online."],
+    ["À la gare, on cherche son train sur le grand tableau des départs.", "At the station, you look for your train on the big departures board."],
+    ["Le tableau indique l'heure, la destination et la voie.", "The board shows the time, the destination and the platform."],
+    ["Parfois, on entend une annonce : « Le train de huit heures douze a un retard de dix minutes. »", "Sometimes you hear an announcement: \"The 8:12 train is delayed by ten minutes.\"", "un retard = a delay. Être en retard = to be late."],
+    ["Dans ce cas, pas de panique : on attend sur le quai.", "In that case, don't panic: you wait on the platform."],
+    ["À vous maintenant ! Imaginez : vous voulez aller à Marseille samedi.", "Your turn now! Imagine: you want to go to Marseille on Saturday."],
+    ["Qu'est-ce que vous dites au guichet ? Répétez avec moi : « Je voudrais un aller simple pour Marseille, s'il vous plaît. »", "What do you say at the ticket office? Repeat after me: \"I'd like a one-way ticket to Marseille, please.\""],
+    ["Très bien ! C'est tout pour aujourd'hui. À la prochaine !", "Very good! That's all for today. See you next time!"]
+  ],
+  quiz: [
+    { type: "mc", q: "Where does Thomas want to go?", options: ["Lyon", "Marseille", "Paris"], answer: 0, ref: "un billet pour Lyon", explain: "« Je voudrais un billet pour Lyon »." },
+    { type: "mc", q: "What kind of ticket does he buy?", options: ["A return ticket", "A one-way ticket", "A monthly pass"], answer: 0, ref: "Un aller-retour. Je pars", explain: "He leaves tomorrow and comes back on Sunday: « Un aller-retour »." },
+    { type: "tf", q: "He has to change trains on the way.", answer: false, ref: "C'est un train direct", explain: "« C'est un train direct » — no change." },
+    { type: "mc", q: "How much does the ticket cost?", options: ["€58", "€85", "€48"], answer: 0, ref: "cinquante-huit euros", explain: "cinquante-huit = 58." },
+    { type: "tf", q: "The departures board shows the platform.", answer: true, ref: "la destination et la voie", explain: "« l'heure, la destination et la voie »." }
+  ],
+  dictation: [
+    { ref: "Je voudrais un billet pour Lyon", blanks: ["voudrais", "billet"] },
+    { ref: "Il arrive à Lyon à dix heures", blanks: ["arrive", "direct"] },
+    { ref: "on attend sur le quai", blanks: ["attend", "quai"] }
+  ],
+  speaking: [
+    { prompt: "Role-play: buy a ticket at the station. Say where, when, and which kind of ticket.", tip: "Je voudrais un aller simple / un aller-retour pour… / Le train part à quelle heure ?", sample: "Bonjour, je voudrais un aller-retour pour Bordeaux, s'il vous plaît. Je pars vendredi matin et je reviens lundi. Le train part à quelle heure ? Je peux payer par carte ?" },
+    { prompt: "Tell Thomas's story in the passé composé (4 sentences).", tip: "Il est allé à la gare… / il a acheté… / il a payé…", sample: "Thomas est allé à la gare. Il a acheté un aller-retour pour Lyon. Il a choisi le train de huit heures douze. Il a payé cinquante-huit euros par carte." },
+    { prompt: "Describe your next trip using the futur proche and 2 saved words.", tip: "Je vais prendre le train… / Je vais partir… / Je vais revenir…", sample: "Le mois prochain, je vais aller à Paris en train. Je vais acheter mon billet sur internet. Je vais partir le samedi matin et je vais revenir le dimanche soir." }
+  ]
+},
+{
+  id: "ls-a2-medecin", level: "A2", source: "podcast", sourceName: "Little Talk in Slow French",
+  sourceUrl: "https://podcasts.apple.com/podcast/id1541856876",
+  title: "Chez le médecin", titleEn: "At the doctor's", wps: 1.7,
+  summary: "A slow story about catching a cold, booking an appointment and visiting a French GP.",
+  vocab: { "malade": "ill / sick", "rhume": "cold", "fièvre": "fever / temperature", "gorge": "throat", "toux": "cough", "rendez-vous": "appointment", "médecin": "doctor", "ordonnance": "prescription", "pharmacie": "pharmacy", "médicaments": "medicines", "repos": "rest", "mal": "pain / ache (avoir mal à)", "carte Vitale": "French health insurance card", "guéri": "better / cured" },
+  lines: [
+    ["Bonjour à tous. Aujourd'hui, je vais vous raconter une petite histoire : la semaine dernière, j'ai été malade.", "Hello everyone. Today, I'm going to tell you a little story: last week, I was ill."],
+    ["Lundi matin, je me suis réveillée avec mal à la gorge.", "On Monday morning, I woke up with a sore throat.", "avoir mal à + body part: j'ai mal à la gorge, à la tête, au dos."],
+    ["J'avais aussi un peu de fièvre et je toussais beaucoup.", "I also had a bit of a temperature and I was coughing a lot.", "Here, just learn « j'avais de la fièvre » as 'I had a temperature'."],
+    ["Alors, j'ai appelé le cabinet médical pour prendre rendez-vous.", "So I called the doctor's surgery to make an appointment.", "prendre rendez-vous = to make an appointment."],
+    ["La secrétaire m'a dit : « Le docteur Martin peut vous voir à seize heures. »", "The receptionist told me: \"Doctor Martin can see you at four p.m.\""],
+    ["À seize heures, je suis arrivée au cabinet et j'ai attendu dans la salle d'attente.", "At four o'clock, I arrived at the surgery and waited in the waiting room."],
+    ["Le médecin m'a demandé : « Qu'est-ce qui ne va pas ? »", "The doctor asked me: \"What's wrong?\"", "Qu'est-ce qui ne va pas ? = What's the matter?"],
+    ["J'ai répondu : « J'ai mal à la gorge, je tousse et je suis très fatiguée. »", "I answered: \"I have a sore throat, I'm coughing and I'm very tired.\""],
+    ["Il a pris ma température : trente-huit degrés. Ensuite, il a regardé ma gorge.", "He took my temperature: thirty-eight degrees. Then he looked at my throat."],
+    ["« Ce n'est pas grave, a-t-il dit. C'est un gros rhume. »", "\"It's nothing serious,\" he said. \"It's a bad cold.\"", "Ce n'est pas grave = it's nothing serious / don't worry."],
+    ["Il m'a donné une ordonnance pour des médicaments contre la toux.", "He gave me a prescription for cough medicine."],
+    ["Il m'a aussi conseillé de boire beaucoup d'eau et de rester au lit deux jours.", "He also advised me to drink lots of water and stay in bed for two days.", "conseiller de + infinitive = to advise to do something."],
+    ["En France, on donne sa carte Vitale au médecin. Comme ça, la Sécurité sociale rembourse une partie de la consultation.", "In France, you give your carte Vitale to the doctor. That way, the national health insurance pays back part of the consultation."],
+    ["Après le rendez-vous, je suis allée à la pharmacie avec mon ordonnance.", "After the appointment, I went to the pharmacy with my prescription."],
+    ["La pharmacienne m'a expliqué : « Prenez ce sirop trois fois par jour, après les repas. »", "The pharmacist explained: \"Take this syrup three times a day, after meals.\""],
+    ["Je suis rentrée à la maison et je me suis couchée tout de suite.", "I went home and went straight to bed."],
+    ["Mon mari m'a préparé une soupe et un thé au miel et au citron.", "My husband made me a soup and a tea with honey and lemon."],
+    ["Deux jours plus tard, je me sentais beaucoup mieux.", "Two days later, I felt much better."],
+    ["Aujourd'hui, je suis complètement guérie et je suis de retour au micro !", "Today, I'm completely better and I'm back at the microphone!"],
+    ["Mon conseil : en hiver, couvrez-vous bien et lavez-vous souvent les mains.", "My tip: in winter, wrap up warm and wash your hands often."],
+    ["Et vous, qu'est-ce que vous faites quand vous avez un rhume ? À bientôt !", "And you, what do you do when you have a cold? See you soon!"]
+  ],
+  quiz: [
+    { type: "mc", q: "What was wrong when she woke up on Monday?", options: ["She had a sore throat", "She had a broken arm", "She had a stomach ache"], answer: 0, ref: "mal à la gorge", explain: "« je me suis réveillée avec mal à la gorge »." },
+    { type: "mc", q: "When was her appointment?", options: ["At 4 p.m.", "At 9 a.m.", "The next day"], answer: 0, ref: "à seize heures", explain: "seize heures = 16:00 = 4 p.m." },
+    { type: "tf", q: "The doctor said it was serious.", answer: false, ref: "Ce n'est pas grave", explain: "« Ce n'est pas grave… C'est un gros rhume. »" },
+    { type: "tf", q: "She has to take the syrup three times a day.", answer: true, ref: "trois fois par jour", explain: "« Prenez ce sirop trois fois par jour, après les repas »." },
+    { type: "mc", q: "What is her advice for winter?", options: ["Dress warmly and wash your hands often", "Go to the doctor every week", "Drink coffee"], answer: 0, ref: "couvrez-vous bien", explain: "« couvrez-vous bien et lavez-vous souvent les mains »." }
+  ],
+  dictation: [
+    { ref: "pour prendre rendez-vous", blanks: ["appelé", "rendez-vous"] },
+    { ref: "Il m'a donné une ordonnance", blanks: ["ordonnance", "toux"] },
+    { ref: "je suis allée à la pharmacie", blanks: ["pharmacie"] }
+  ],
+  speaking: [
+    { prompt: "Role-play: you are at the doctor's. Explain what's wrong (3–4 symptoms).", tip: "J'ai mal à la tête / à la gorge / au ventre… Je suis fatigué(e). J'ai de la fièvre.", sample: "Bonjour docteur. Depuis hier, j'ai mal à la tête et à la gorge. J'ai un peu de fièvre et je tousse beaucoup. Je suis très fatigué et je n'ai pas faim." },
+    { prompt: "Retell the story in 5 sentences, using the passé composé.", tip: "Elle s'est réveillée… / elle a appelé… / le médecin a dit… / elle est allée…", sample: "Lundi, elle s'est réveillée avec mal à la gorge. Elle a appelé le cabinet et elle a pris rendez-vous. Le médecin a dit que c'était un rhume. Il lui a donné une ordonnance. Ensuite, elle est allée à la pharmacie." },
+    { prompt: "Give a friend with a cold three pieces of advice. Use 2 saved words.", tip: "Bois… / Reste… / Prends… (imperative with tu)", sample: "Bois beaucoup d'eau et du thé au miel. Reste au lit deux jours et prends du repos. Si tu as de la fièvre, prends rendez-vous chez le médecin." }
+  ]
+},
+{
+  id: "ls-b1-repas", level: "B1", source: "podcast", sourceName: "innerFrench",
+  sourceUrl: "https://innerfrench.com/",
+  title: "Le repas à la française", titleEn: "The French way of eating", wps: 2.3,
+  summary: "Why French people take time to eat, eat at fixed times and rarely snack — and how that's changing.",
+  vocab: { "repas": "meal", "horaires": "times / schedule", "grignoter": "to snack", "entrée": "starter", "plat principal": "main course", "pause déjeuner": "lunch break", "cantine": "canteen", "convivialité": "togetherness / conviviality", "goûter": "afternoon snack (for children)", "patrimoine": "heritage", "plats préparés": "ready meals", "sandwich": "sandwich", "tendance": "trend" },
+  lines: [
+    ["Salut ! Aujourd'hui, on va parler d'un sujet très important pour les Français : le repas.", "Hi! Today we're going to talk about a very important topic for French people: the meal."],
+    ["Vous avez peut-être remarqué que, en France, les restaurants ferment souvent leur cuisine à quatorze heures.", "You may have noticed that in France, restaurants often close their kitchen at 2 p.m."],
+    ["C'est parce que les Français mangent à des heures assez précises.", "That's because French people eat at fairly precise times."],
+    ["Le déjeuner, c'est entre midi et quatorze heures, et le dîner, vers vingt heures.", "Lunch is between noon and 2 p.m., and dinner around 8 p.m."],
+    ["En dehors de ces horaires, on mange peu. Grignoter toute la journée, ce n'est pas très bien vu.", "Outside those times, people eat little. Snacking all day isn't really approved of.", "bien vu / mal vu = socially approved / frowned upon."],
+    ["Il y a une exception : le goûter, vers seize heures, surtout pour les enfants.", "There's one exception: the goûter, around 4 p.m., especially for children."],
+    ["Un repas traditionnel a plusieurs étapes : une entrée, un plat principal, puis du fromage ou un dessert.", "A traditional meal has several stages: a starter, a main course, then cheese or a dessert."],
+    ["Même à la cantine de l'école, les enfants mangent souvent comme ça.", "Even in the school canteen, children often eat like that."],
+    ["Mais ce qui compte le plus, ce n'est pas ce qu'on mange : c'est le moment partagé.", "But what matters most isn't what you eat: it's the shared moment.", "ce qui compte = what matters; ce qu'on mange = what you eat."],
+    ["On mange ensemble, à table, et on prend le temps de discuter.", "People eat together, at the table, and take time to talk."],
+    ["D'ailleurs, le « repas gastronomique des Français » est inscrit au patrimoine culturel immatériel de l'UNESCO depuis 2010.", "In fact, the 'gastronomic meal of the French' has been on UNESCO's intangible cultural heritage list since 2010.", "d'ailleurs = besides / in fact."],
+    ["Moi, quand j'ai vécu à l'étranger, c'est quelque chose qui m'a beaucoup manqué.", "When I lived abroad, it's something I really missed.", "manquer à: ça m'a manqué = I missed it (the thing is the subject!)."],
+    ["Mes collègues mangeaient un sandwich devant l'ordinateur en dix minutes, et ça me choquait un peu !", "My colleagues ate a sandwich in front of the computer in ten minutes, and that shocked me a bit!", "mangeaient / choquait = repeated past habits. Just understand them as 'used to eat / used to shock'."],
+    ["Cela dit, les habitudes changent aussi en France.", "That said, habits are changing in France too."],
+    ["Dans les grandes villes, la pause déjeuner est de plus en plus courte.", "In big cities, the lunch break is getting shorter and shorter."],
+    ["Beaucoup de gens achètent un plat à emporter ou un sandwich, et mangent au bureau.", "Lots of people buy a takeaway or a sandwich and eat at the office."],
+    ["Les plats préparés et la livraison à domicile sont aussi devenus très populaires.", "Ready meals and home delivery have also become very popular."],
+    ["Est-ce que ça veut dire que le repas à la française va disparaître ? Je ne crois pas.", "Does that mean the French way of eating is going to disappear? I don't think so."],
+    ["Le week-end, les repas de famille restent sacrés, et ils peuvent durer des heures !", "At the weekend, family meals are still sacred, and they can last for hours!"],
+    ["Et il y a une nouvelle tendance : beaucoup de jeunes s'intéressent à la cuisine maison et aux produits locaux.", "And there's a new trend: many young people are interested in home cooking and local produce."],
+    ["Et chez vous, comment ça se passe ? Vous mangez à quelle heure, et avec qui ?", "And where you live, how does it work? What time do you eat, and with whom?"],
+    ["Dites-le-moi, et à la semaine prochaine !", "Tell me, and see you next week!"]
+  ],
+  quiz: [
+    { type: "mc", q: "What time do French people usually have dinner, according to the episode?", options: ["Around 8 p.m.", "Around 6 p.m.", "After 10 p.m."], answer: 0, ref: "vers vingt heures", explain: "« le dîner, vers vingt heures »." },
+    { type: "tf", q: "Snacking all day is well accepted in France.", answer: false, ref: "Grignoter toute la journée", explain: "« ce n'est pas très bien vu » — it's frowned upon." },
+    { type: "mc", q: "What matters most in a French meal, according to her?", options: ["The shared moment", "Expensive food", "Eating quickly"], answer: 0, ref: "le moment partagé", explain: "« ce qui compte le plus… c'est le moment partagé »." },
+    { type: "tf", q: "When she lived abroad, she missed French mealtimes.", answer: true, ref: "m'a beaucoup manqué", explain: "« c'est quelque chose qui m'a beaucoup manqué »." },
+    { type: "mc", q: "What new trend does she mention among young people?", options: ["Home cooking and local produce", "Skipping lunch", "Eating only ready meals"], answer: 0, ref: "nouvelle tendance", explain: "« beaucoup de jeunes s'intéressent à la cuisine maison et aux produits locaux »." }
+  ],
+  dictation: [
+    { ref: "Grignoter toute la journée", blanks: ["Grignoter", "journée"] },
+    { ref: "une entrée, un plat principal", blanks: ["entrée", "dessert"] },
+    { ref: "la pause déjeuner est de plus en plus courte", blanks: ["pause", "courte"] }
+  ],
+  speaking: [
+    { prompt: "Compare mealtimes in your country with French mealtimes (4–5 sentences).", tip: "Chez moi, on mange… / En France, par contre… / Je préfère… parce que…", sample: "Chez moi, on déjeune vers treize heures et on dîne assez tard, vers vingt et une heures. En France, par contre, les horaires sont plus fixes. Chez nous, on grignote plus souvent. Je préfère le système français, parce qu'on prend le temps de manger ensemble." },
+    { prompt: "Summarize the episode: traditions, changes, and the speaker's opinion.", tip: "Elle explique que… / Pourtant… / Elle pense que…", sample: "La présentatrice explique que les Français mangent à des heures précises et prennent leur temps. Le repas est un moment partagé, et il est inscrit au patrimoine de l'UNESCO. Pourtant, les habitudes changent dans les grandes villes. Mais elle pense que le repas à la française ne va pas disparaître." },
+    { prompt: "Describe a memorable meal you had, using the passé composé and 2 saved words.", tip: "L'année dernière, j'ai mangé… / Nous avons commencé par une entrée…", sample: "L'été dernier, j'ai fait un grand repas de famille chez ma grand-mère. Nous avons commencé par une entrée de tomates. Ensuite, nous avons mangé du poulet avec des légumes. Le repas a duré quatre heures, et nous avons beaucoup discuté." }
+  ]
+},
+{
+  id: "ls-b1-journal2", level: "B1", source: "podcast", sourceName: "RFI · Journal en français facile",
+  sourceUrl: "https://francaisfacile.rfi.fr/",
+  title: "Journal facile : musées gratuits, festival et neige", titleEn: "Easy news: free museums, a festival and snow", wps: 2.3,
+  summary: "A second practice bulletin in clear French: culture, a music festival and winter weather. The events are invented.",
+  vocab: { "gratuit": "free (no cost)", "gratuits": "free (no cost)", "ministère": "ministry", "mesure": "measure", "visiteurs": "visitors", "billetterie": "ticket office", "bénévoles": "volunteers", "spectateurs": "spectators", "chutes de neige": "snowfall", "routes": "roads", "prudence": "caution", "vigilance": "(weather) alert", "équipements": "equipment", "déneigement": "snow clearing" },
+  lines: [
+    ["Bonsoir et bienvenue dans ce nouveau journal en français facile.", "Good evening and welcome to this new news bulletin in easy French."],
+    ["Au programme ce soir : des musées gratuits pour les jeunes, un festival de musique qui bat des records, et la neige qui arrive dans l'est.", "Tonight: free museums for young people, a music festival breaking records, and snow arriving in the east.", "battre un record = to break a record."],
+    ["Ce bulletin est un exercice : les informations sont imaginées pour l'entraînement.", "This bulletin is an exercise: the news items are invented for practice."],
+    ["Commençons par la culture. À partir du mois prochain, les musées nationaux vont être gratuits pour les moins de vingt-six ans.", "Let's begin with culture. From next month, national museums will be free for under-26s.", "à partir de = from (a date onwards)."],
+    ["Le ministère de la Culture explique que cette mesure doit aider les jeunes à découvrir l'art.", "The Ministry of Culture explains that this measure should help young people discover art."],
+    ["Pour en profiter, il suffit de montrer une pièce d'identité à la billetterie.", "To take advantage of it, you just need to show ID at the ticket office.", "il suffit de + infinitive = you only need to."],
+    ["Beaucoup d'étudiants sont contents. « Je vais enfin pouvoir aller au musée chaque semaine ! », dit Inès, vingt ans.", "Many students are happy. \"I'll finally be able to go to the museum every week!\" says Inès, 20."],
+    ["Mais certains directeurs de musées s'inquiètent : ils craignent d'avoir trop de visiteurs le week-end.", "But some museum directors are worried: they fear having too many visitors at weekends."],
+    ["Passons à la musique. Le festival des Trois Rivières a fermé ses portes hier soir, après quatre jours de concerts.", "On to music. The Three Rivers festival closed its doors last night, after four days of concerts."],
+    ["Il a accueilli plus de cent mille spectateurs : c'est un record.", "It welcomed more than one hundred thousand spectators: that's a record."],
+    ["Plus de mille bénévoles ont aidé à organiser l'événement.", "More than a thousand volunteers helped organise the event.", "un bénévole = a volunteer (unpaid)."],
+    ["Cette année, le festival a aussi fait un effort pour l'environnement : verres réutilisables et navettes gratuites depuis la gare.", "This year, the festival also made an effort for the environment: reusable cups and free shuttles from the station."],
+    ["Les organisateurs ont déjà annoncé les dates de l'année prochaine.", "The organisers have already announced next year's dates."],
+    ["Enfin, la météo. De fortes chutes de neige sont attendues cette nuit dans l'est de la France.", "Finally, the weather. Heavy snowfall is expected tonight in the east of France."],
+    ["Six départements sont en vigilance orange.", "Six départements are on orange alert.", "un département = an administrative area of France."],
+    ["Les autorités demandent aux automobilistes d'éviter les déplacements, ou de rouler avec prudence.", "The authorities are asking drivers to avoid travelling, or to drive carefully."],
+    ["Les équipes de déneigement vont travailler toute la nuit pour dégager les routes.", "Snow-clearing teams are going to work all night to clear the roads."],
+    ["Dans certaines communes, les écoles vont rester fermées demain matin.", "In some towns, schools will stay closed tomorrow morning."],
+    ["Mais la neige fait aussi des heureux : les stations de ski de la région vont ouvrir plus tôt que prévu.", "But the snow also makes some people happy: the region's ski resorts are going to open earlier than planned.", "plus tôt que prévu = earlier than planned."],
+    ["C'est la fin de ce journal. Merci de l'avoir écouté, et à demain !", "That's the end of this bulletin. Thanks for listening, and see you tomorrow!"]
+  ],
+  quiz: [
+    { type: "mc", q: "Who will be able to visit national museums for free?", options: ["People under 26", "Everyone at weekends", "Only teachers"], answer: 0, ref: "moins de vingt-six ans", explain: "« gratuits pour les moins de vingt-six ans »." },
+    { type: "tf", q: "Some museum directors are worried about the measure.", answer: true, ref: "s'inquiètent", explain: "They fear too many visitors at weekends." },
+    { type: "mc", q: "How many spectators did the festival welcome?", options: ["More than 100,000", "About 10,000", "1,000"], answer: 0, ref: "cent mille spectateurs", explain: "cent mille = 100,000 (the 1,000 were volunteers)." },
+    { type: "tf", q: "Drivers are encouraged to travel tonight in the east.", answer: false, ref: "éviter les déplacements", explain: "They are asked to avoid travelling or drive carefully." },
+    { type: "mc", q: "What good news does the snow bring?", options: ["Ski resorts will open earlier", "Schools get a holiday all week", "Trains will be free"], answer: 0, ref: "stations de ski", explain: "« les stations de ski… vont ouvrir plus tôt que prévu »." }
+  ],
+  dictation: [
+    { ref: "il suffit de montrer", blanks: ["suffit", "billetterie"] },
+    { ref: "mille bénévoles", blanks: ["bénévoles", "organiser"] },
+    { ref: "De fortes chutes de neige", blanks: ["neige", "attendues"] }
+  ],
+  speaking: [
+    { prompt: "Give your opinion on free museums for young people: one advantage, one problem.", tip: "À mon avis… / C'est une bonne idée parce que… / Par contre…", sample: "À mon avis, c'est une très bonne idée, parce que les musées coûtent cher pour les étudiants. Les jeunes vont découvrir l'art plus facilement. Par contre, il va peut-être y avoir trop de monde le week-end." },
+    { prompt: "Present one of the three news items as if you were the journalist.", tip: "Use short sentences, the présent and the futur proche.", sample: "Ce soir, il neige dans l'est de la France. Six départements sont en vigilance orange. Les autorités demandent aux automobilistes de rester prudents. Demain matin, certaines écoles vont rester fermées." },
+    { prompt: "Talk about a festival or a concert you went to, using the passé composé and 2 saved words.", tip: "L'année dernière, je suis allé(e)… / J'ai vu… / Il y avait…", sample: "L'été dernier, je suis allée à un festival de musique avec des amis. Nous avons vu cinq concerts en deux jours. Il y avait beaucoup de spectateurs et des bénévoles très sympas. Nous sommes rentrés fatigués mais heureux." }
+  ]
+},
+{
+  id: "ls-b1-astuces", level: "B1", source: "youtube", sourceName: "French Mornings with Elisa",
+  sourceUrl: "https://www.youtube.com/results?search_query=French+Mornings+with+Elisa",
+  title: "Mes 5 astuces pour progresser en français", titleEn: "My 5 tips to improve your French", wps: 2.2,
+  summary: "A warm, practical video with five habits for learners: routine, listening, speaking out loud, a notebook and patience.",
+  vocab: { "astuces": "tips / tricks", "progresser": "to improve / make progress", "routine": "routine", "à voix haute": "out loud", "carnet": "notebook", "erreurs": "mistakes", "se tromper": "to make a mistake", "motivation": "motivation", "régulièrement": "regularly", "sous-titres": "subtitles", "patient": "patient", "niveau": "level" },
+  lines: [
+    ["Bonjour à tous ! Installez-vous avec votre café : aujourd'hui, je vous donne mes cinq astuces pour progresser en français.", "Hello everyone! Settle in with your coffee: today I'm giving you my five tips to improve your French."],
+    ["Première astuce : faites un peu de français tous les jours, même dix minutes.", "First tip: do a little French every day, even ten minutes.", "Imperative with vous: faites, écoutez, parlez…"],
+    ["C'est mieux d'étudier dix minutes chaque jour que deux heures le dimanche.", "It's better to study ten minutes every day than two hours on Sunday.", "c'est mieux de… que… = it's better to… than…"],
+    ["Par exemple, écoutez un podcast dans le bus, ou relisez vos mots le soir.", "For example, listen to a podcast on the bus, or review your words in the evening."],
+    ["Deuxième astuce : écoutez beaucoup, et pas seulement des choses faciles.", "Second tip: listen a lot, and not only to easy things."],
+    ["Au début, regardez des vidéos avec des sous-titres en français, puis essayez sans sous-titres.", "At first, watch videos with French subtitles, then try without subtitles."],
+    ["Vous n'allez pas tout comprendre, et ce n'est pas grave ! Votre oreille s'habitue petit à petit.", "You won't understand everything, and that's okay! Your ear gets used to it little by little."],
+    ["Troisième astuce : parlez à voix haute, même seul.", "Third tip: speak out loud, even on your own."],
+    ["Moi, quand j'ai appris l'anglais, je répétais les phrases des séries dans ma cuisine. Mes voisins ont dû me trouver bizarre !", "When I learned English, I used to repeat lines from TV series in my kitchen. My neighbours must have found me weird!", "ont dû = must have. Je répétais = I used to repeat (a past habit)."],
+    ["C'est exactement le principe du shadowing : on répète en même temps que la personne qui parle.", "That's exactly the idea of shadowing: you repeat at the same time as the person speaking."],
+    ["Quatrième astuce : gardez un carnet de vocabulaire, ou une application.", "Fourth tip: keep a vocabulary notebook, or an app."],
+    ["Mais attention : n'écrivez pas seulement le mot. Écrivez une phrase complète avec le mot.", "But careful: don't just write the word. Write a full sentence with the word."],
+    ["Comme ça, vous apprenez aussi comment on l'utilise.", "That way, you also learn how it's used."],
+    ["Cinquième et dernière astuce, la plus importante : soyez patients avec vous-mêmes.", "Fifth and last tip, the most important one: be patient with yourselves.", "soyez = imperative of être (vous)."],
+    ["Tout le monde fait des erreurs. Se tromper, c'est normal : c'est comme ça qu'on apprend.", "Everyone makes mistakes. Getting it wrong is normal: that's how we learn."],
+    ["Il y a des semaines où on a l'impression de ne pas progresser. Continuez quand même !", "There are weeks when you feel you're not making progress. Keep going anyway!", "quand même = anyway / all the same."],
+    ["Un jour, vous allez regarder un film en français et vous allez vous dire : « Mais… je comprends tout ! »", "One day, you'll watch a film in French and you'll say to yourself: \"But… I understand everything!\""],
+    ["Et ce jour-là, vous allez être très fiers de vous.", "And that day, you'll be very proud of yourselves."],
+    ["Alors, quelle astuce est-ce que vous allez essayer cette semaine ?", "So, which tip are you going to try this week?"],
+    ["Dites-le-moi dans les commentaires, et à très vite pour un autre café !", "Tell me in the comments, and see you very soon for another coffee!"]
+  ],
+  quiz: [
+    { type: "mc", q: "What is better, according to the first tip?", options: ["Ten minutes every day", "Two hours on Sunday", "One long course a month"], answer: 0, ref: "dix minutes chaque jour", explain: "« C'est mieux d'étudier dix minutes chaque jour que deux heures le dimanche »." },
+    { type: "tf", q: "She says you must understand everything when you listen.", answer: false, ref: "Vous n'allez pas tout comprendre", explain: "« Vous n'allez pas tout comprendre, et ce n'est pas grave ! »" },
+    { type: "mc", q: "How did she practise English?", options: ["Repeating lines from series in her kitchen", "Reading grammar books", "Writing emails"], answer: 0, ref: "dans ma cuisine", explain: "« je répétais les phrases des séries dans ma cuisine »." },
+    { type: "tf", q: "In your notebook, she suggests writing a full sentence with each word.", answer: true, ref: "Écrivez une phrase complète", explain: "So you also learn how the word is used." },
+    { type: "mc", q: "Which tip is the most important for her?", options: ["Be patient with yourself", "Use an app", "Watch films without subtitles"], answer: 0, ref: "la plus importante", explain: "« la plus importante : soyez patients avec vous-mêmes »." }
+  ],
+  dictation: [
+    { ref: "même dix minutes", blanks: ["jours", "minutes"] },
+    { ref: "parlez à voix haute", blanks: ["parlez", "seul"] },
+    { ref: "Se tromper, c'est normal", blanks: ["erreurs", "normal"] }
+  ],
+  speaking: [
+    { prompt: "Which of her five tips do you already use, and which one are you going to try? Explain why.", tip: "J'utilise déjà… / Cette semaine, je vais essayer… parce que…", sample: "J'écoute déjà des podcasts dans le bus, donc j'utilise la deuxième astuce. Cette semaine, je vais essayer de parler à voix haute, parce que je suis timide quand je parle français. Je vais aussi écrire des phrases complètes dans mon carnet." },
+    { prompt: "Give your own best tip for learning a language, with an example from your life.", tip: "Mon astuce, c'est de… / Par exemple, l'année dernière, j'ai…", sample: "Mon astuce, c'est de changer la langue de son téléphone. L'année dernière, j'ai mis mon téléphone en français. Au début, c'était difficile, mais j'ai appris beaucoup de mots utiles." },
+    { prompt: "Shadowing challenge: pick 3 lines from Part 2, shadow them 3 times, record yourself, then compare with the audio.", tip: "Copy the rhythm and the rising tone at the end of questions.", sample: "Troisième astuce : parlez à voix haute, même seul. C'est exactement le principe du shadowing : on répète en même temps que la personne qui parle." }
+  ]
+},
+{
+  id: "ls-b2-ia-ecole", level: "B2", source: "podcast", sourceName: "France Culture (style)",
+  sourceUrl: "https://www.radiofrance.fr/franceculture",
+  title: "L'intelligence artificielle à l'école : menace ou outil ?", titleEn: "AI at school: threat or tool?", wps: 2.7,
+  summary: "A radio debate intro on AI chatbots at school: cheating, new ways of teaching, inequality and critical thinking.",
+  vocab: { "intelligence artificielle": "artificial intelligence", "enseignants": "teachers", "élèves": "pupils", "devoirs": "homework", "tricher": "to cheat", "triche": "cheating", "interdire": "to ban", "outil": "tool", "esprit critique": "critical thinking", "inégalités": "inequalities", "évaluation": "assessment", "à l'oral": "orally", "fiable": "reliable", "rédiger": "to write / draft" },
+  lines: [
+    ["Bonsoir. Depuis quelques années, des millions d'élèves ont accès, sur leur téléphone, à des outils capables de rédiger une dissertation en quelques secondes.", "Good evening. For a few years now, millions of pupils have had access, on their phones, to tools able to write an essay in a few seconds."],
+    ["Pour certains enseignants, c'est une catastrophe ; pour d'autres, une chance historique.", "For some teachers, it's a disaster; for others, a historic opportunity."],
+    ["Ce soir, nous nous demandons si l'intelligence artificielle est une menace pour l'école, ou un nouvel outil comme un autre.", "Tonight, we ask whether artificial intelligence is a threat to schools, or just another new tool."],
+    ["Commençons par la crainte la plus répandue : la triche.", "Let's start with the most widespread fear: cheating.", "la plus répandue = the most widespread."],
+    ["Quand un devoir à la maison peut être écrit par une machine, comment savoir ce que l'élève a réellement compris ?", "When homework can be written by a machine, how can you know what the pupil has really understood?"],
+    ["Certains établissements ont choisi d'interdire purement et simplement ces outils.", "Some schools have chosen to ban these tools outright.", "purement et simplement = outright, completely."],
+    ["D'autres ont préféré changer leur manière d'évaluer : davantage d'exercices en classe, davantage d'examens à l'oral.", "Others have preferred to change the way they assess: more exercises in class, more oral exams."],
+    ["Car, comme le rappelle une professeure de lettres que nous avons interrogée, « on ne peut pas faire semblant de comprendre à l'oral ».", "Because, as a literature teacher we interviewed points out, \"you can't pretend to understand in an oral exam\".", "faire semblant de = to pretend to."],
+    ["Mais réduire le débat à la triche serait une erreur.", "But reducing the debate to cheating would be a mistake.", "serait = would be (conditional)."],
+    ["Bien utilisée, l'intelligence artificielle peut aussi aider les élèves en difficulté.", "Used well, artificial intelligence can also help struggling pupils."],
+    ["Elle peut réexpliquer une notion autrement, proposer des exercices adaptés, ou corriger une rédaction à n'importe quelle heure.", "It can explain a concept in another way, suggest suitable exercises, or correct a piece of writing at any time of day."],
+    ["Pour les familles qui n'ont pas les moyens de payer des cours particuliers, c'est loin d'être négligeable.", "For families who can't afford private lessons, that's far from insignificant.", "ne pas avoir les moyens de = not to be able to afford."],
+    ["Encore faut-il que tous les élèves aient le même accès à ces outils, et sachent s'en servir.", "Still, all pupils need to have the same access to these tools, and know how to use them.", "Encore faut-il que… = but it still requires that… (a formal way to add a condition)."],
+    ["Sinon, l'intelligence artificielle risque de creuser les inégalités au lieu de les réduire.", "Otherwise, AI risks widening inequalities instead of reducing them.", "au lieu de = instead of."],
+    ["Reste une question essentielle : celle de l'esprit critique.", "One essential question remains: critical thinking."],
+    ["Ces outils se trompent, inventent parfois des sources, et présentent leurs erreurs avec beaucoup d'assurance.", "These tools make mistakes, sometimes invent sources, and present their errors with great confidence."],
+    ["Apprendre à vérifier une information, à comparer, à douter : voilà peut-être la compétence la plus importante de demain.", "Learning to check information, to compare, to doubt: that may be the most important skill of tomorrow."],
+    ["Plusieurs pays ont d'ailleurs commencé à intégrer l'usage de l'intelligence artificielle dans les programmes scolaires.", "Several countries have in fact started to include the use of AI in school curricula."],
+    ["Alors, faut-il avoir peur ? Peut-être pas. Mais il faut certainement repenser ce que l'on attend de l'école.", "So, should we be afraid? Perhaps not. But we certainly need to rethink what we expect from school."],
+    ["Pour en débattre, nous recevons une chercheuse en sciences de l'éducation et un professeur de mathématiques. Bonsoir à vous deux.", "To discuss it, we're joined by an education researcher and a maths teacher. Good evening to you both."]
+  ],
+  quiz: [
+    { type: "mc", q: "What is the most widespread fear about AI at school?", options: ["Cheating", "Teachers losing their jobs", "Phones breaking"], answer: 0, ref: "la triche", explain: "« la crainte la plus répandue : la triche »." },
+    { type: "mc", q: "How have some schools changed their assessment?", options: ["More class exercises and oral exams", "More homework", "No exams at all"], answer: 0, ref: "davantage d'examens à l'oral", explain: "« davantage d'exercices en classe, davantage d'examens à l'oral »." },
+    { type: "tf", q: "The programme says AI can only be harmful for struggling pupils.", answer: false, ref: "en difficulté", explain: "Used well, it can help struggling pupils (explanations, exercises, corrections)." },
+    { type: "tf", q: "Unequal access to AI could widen inequalities.", answer: true, ref: "creuser les inégalités", explain: "« risque de creuser les inégalités au lieu de les réduire »." },
+    { type: "mc", q: "Which skill may be the most important for tomorrow, according to the programme?", options: ["Checking and questioning information", "Typing fast", "Memorising dates"], answer: 0, ref: "vérifier une information", explain: "« Apprendre à vérifier une information, à comparer, à douter »." }
+  ],
+  dictation: [
+    { ref: "interdire purement et simplement", blanks: ["interdire", "outils"] },
+    { ref: "faire semblant de comprendre", blanks: ["semblant", "oral"] },
+    { ref: "creuser les inégalités", blanks: ["inégalités", "réduire"] }
+  ],
+  speaking: [
+    { prompt: "Should AI tools be banned at school? Argue for a nuanced position with one example.", tip: "Il ne faut pas… mais… / Bien utilisée, … / En revanche, … / C'est pourquoi…", sample: "À mon avis, il ne faut pas interdire l'intelligence artificielle, mais il faut l'encadrer. Bien utilisée, elle peut réexpliquer une leçon difficile. En revanche, si un élève copie ses devoirs, il n'apprend rien. C'est pourquoi les professeurs devraient faire plus d'exercices en classe et à l'oral." },
+    { prompt: "Summarize the three main points of the programme (cheating, help, critical thinking).", tip: "D'abord… / Ensuite… / Enfin… / Selon le programme…", sample: "D'abord, beaucoup d'enseignants ont peur de la triche, et certains changent leur manière d'évaluer. Ensuite, l'intelligence artificielle peut aider les élèves en difficulté, mais seulement si tout le monde y a accès. Enfin, il faut apprendre aux élèves à vérifier les informations, parce que ces outils se trompent." },
+    { prompt: "Tell how you have used (or could use) AI to learn French, with its advantages and limits. Use 2 saved words.", tip: "Je l'ai utilisée pour… / C'est utile pour… / Mais il faut vérifier…", sample: "J'ai déjà utilisé l'intelligence artificielle pour corriger mes rédactions en français. C'est utile, parce qu'elle explique mes erreurs. Mais elle n'est pas toujours fiable, donc je vérifie dans le dictionnaire. Et pour parler, rien ne remplace une vraie conversation." }
+  ]
+},
+{
+  id: "ls-b2-boulanger", level: "B2", source: "youtube", sourceName: "ARTE (documentary style)",
+  sourceUrl: "https://www.arte.tv/fr/",
+  title: "Le dernier boulanger du village", titleEn: "The last baker in the village", wps: 2.6,
+  summary: "A documentary-style portrait of a village baker at 4 a.m.: craft, rural decline and a young apprentice.",
+  vocab: { "pétrin": "kneading machine / trough", "pâte": "dough", "levain": "sourdough starter", "four": "oven", "fournée": "batch (from the oven)", "apprenti": "apprentice", "artisan": "craftsman", "désertification": "rural depopulation", "commerces": "shops", "tournée": "delivery round", "farine": "flour", "pétrir": "to knead", "retraite": "retirement", "relève": "successor(s) / the next generation" },
+  lines: [
+    ["Quatre heures du matin. Le village dort encore, mais une lumière est déjà allumée au bout de la rue principale.", "Four in the morning. The village is still asleep, but a light is already on at the end of the main street."],
+    ["Derrière la vitrine, Jean-Pierre, soixante-deux ans, plonge les mains dans la pâte.", "Behind the shop window, Jean-Pierre, sixty-two, plunges his hands into the dough."],
+    ["Depuis trente-cinq ans, il se lève avant tout le monde pour que ses voisins aient du pain frais au petit-déjeuner.", "For thirty-five years, he has got up before everyone else so that his neighbours have fresh bread at breakfast.", "pour que + subjunctive (aient) = so that. Just recognise it."],
+    ["« Le pain, c'est vivant, explique-t-il. Le levain, il faut le nourrir tous les jours, comme un animal. »", "\"Bread is alive,\" he explains. \"Sourdough starter needs feeding every day, like an animal.\""],
+    ["Il ne travaille qu'avec de la farine d'un moulin situé à vingt kilomètres.", "He only works with flour from a mill twenty kilometres away.", "ne… que = only."],
+    ["La première fournée sort du four vers six heures. L'odeur envahit aussitôt la rue.", "The first batch comes out of the oven around six. The smell immediately fills the street."],
+    ["Il y a vingt ans, le village comptait encore une épicerie, un café et un bureau de poste.", "Twenty years ago, the village still had a grocery, a café and a post office.", "comptait = 'had' (description of the past). Learn it as a block."],
+    ["Aujourd'hui, la boulangerie est le dernier commerce ouvert.", "Today, the bakery is the last shop open."],
+    ["Comme beaucoup de communes rurales, le village a perdu une partie de ses habitants, partis vers les villes pour trouver du travail.", "Like many rural communities, the village has lost some of its inhabitants, who left for the cities to find work."],
+    ["Les sociologues parlent de désertification : quand les commerces ferment, les jeunes partent, et les commerces ferment encore davantage.", "Sociologists talk about rural depopulation: when shops close, young people leave, and even more shops close."],
+    ["Pour beaucoup d'habitants âgés, la boulangerie est bien plus qu'un magasin.", "For many elderly residents, the bakery is much more than a shop."],
+    ["« Ici, on prend des nouvelles des uns et des autres, raconte Simone, quatre-vingt-quatre ans. Si la boulangerie ferme, le village meurt. »", "\"Here, we catch up on each other's news,\" says Simone, eighty-four. \"If the bakery closes, the village dies.\"", "prendre des nouvelles de quelqu'un = to ask how someone is doing."],
+    ["Deux fois par semaine, Jean-Pierre fait aussi une tournée en camionnette dans les hameaux voisins.", "Twice a week, Jean-Pierre also does a delivery round by van to the nearby hamlets."],
+    ["Mais dans trois ans, il prendra sa retraite. Et la question de la relève l'inquiète.", "But in three years, he'll retire. And the question of who will take over worries him.", "prendra = futur simple of prendre (= va prendre)."],
+    ["C'est là qu'intervient Léo, dix-neuf ans, apprenti depuis septembre.", "That's where Léo comes in, nineteen, an apprentice since September."],
+    ["Léo a grandi en ville. Il a découvert le métier lors d'un stage, et il ne l'a plus quitté.", "Léo grew up in the city. He discovered the trade during an internship, and he's never left it since."],
+    ["« Mes amis trouvent ça fou de se lever à trois heures, sourit-il. Mais quand je vois les clients repartir avec leur pain, je suis fier. »", "\"My friends think it's crazy to get up at three,\" he smiles. \"But when I see the customers leave with their bread, I'm proud.\""],
+    ["Jean-Pierre lui transmet tout : les gestes, les recettes, et le nom de chaque client.", "Jean-Pierre passes everything on to him: the techniques, the recipes, and the name of every customer.", "transmettre = to pass on (knowledge)."],
+    ["Rien ne garantit que Léo reprendra la boutique. Les prêts sont lourds, et les nuits sont courtes.", "Nothing guarantees that Léo will take over the shop. The loans are heavy, and the nights are short."],
+    ["Mais ce matin, au moment où le soleil se lève, ils sortent ensemble la dernière fournée.", "But this morning, as the sun rises, they take out the last batch together."],
+    ["Et dans la rue, la première cliente attend déjà devant la porte.", "And in the street, the first customer is already waiting at the door."]
+  ],
+  quiz: [
+    { type: "mc", q: "How long has Jean-Pierre been a baker?", options: ["35 years", "62 years", "20 years"], answer: 0, ref: "Depuis trente-cinq ans", explain: "He is 62, and has been baking for 35 years (« depuis trente-cinq ans »)." },
+    { type: "tf", q: "The village still has a café and a post office.", answer: false, ref: "le dernier commerce ouvert", explain: "Today, the bakery is « le dernier commerce ouvert »." },
+    { type: "mc", q: "What does 'désertification' describe here?", options: ["Shops closing and young people leaving", "A drought", "Too many tourists"], answer: 0, ref: "désertification", explain: "« quand les commerces ferment, les jeunes partent… »" },
+    { type: "tf", q: "For Simone, the bakery is important for social life in the village.", answer: true, ref: "Si la boulangerie ferme", explain: "« Ici, on prend des nouvelles… Si la boulangerie ferme, le village meurt. »" },
+    { type: "mc", q: "Who is Léo?", options: ["A 19-year-old apprentice", "Jean-Pierre's son", "A customer"], answer: 0, ref: "apprenti depuis septembre", explain: "« Léo, dix-neuf ans, apprenti depuis septembre »." }
+  ],
+  dictation: [
+    { ref: "La première fournée sort du four", blanks: ["fournée", "four"] },
+    { ref: "le dernier commerce ouvert", blanks: ["boulangerie", "commerce"] },
+    { ref: "il prendra sa retraite", blanks: ["retraite", "relève"] }
+  ],
+  speaking: [
+    { prompt: "Why are small village shops important? Give a nuanced answer with examples.", tip: "D'une part… d'autre part… / Pour les personnes âgées… / Cependant…", sample: "D'une part, les petits commerces sont des lieux de rencontre, surtout pour les personnes âgées. D'autre part, ils évitent de prendre la voiture pour faire ses courses. Cependant, ils sont souvent plus chers, et beaucoup de gens préfèrent le supermarché. C'est pourquoi beaucoup de villages perdent leurs commerces." },
+    { prompt: "Describe Jean-Pierre's morning in 5 sentences, using the passé composé ('Ce matin, il…').", tip: "il s'est levé… / il a préparé… / il a sorti… / la première cliente est arrivée…", sample: "Ce matin, Jean-Pierre s'est levé à trois heures. Il a préparé la pâte avec Léo. Vers six heures, ils ont sorti la première fournée du four. Ensuite, Jean-Pierre a ouvert la boutique. La première cliente est arrivée très tôt." },
+    { prompt: "Would you like to do a job like Léo's? Explain why or why not. Use 2 saved words.", tip: "J'aimerais… parce que… / Je ne pourrais pas… / Ce qui me plaît, c'est…", sample: "Je ne pense pas que je pourrais me lever à trois heures tous les matins ! Mais ce qui me plaît dans ce métier, c'est le travail avec les mains et le contact avec les clients. Je trouve beau qu'un artisan transmette son savoir à un apprenti." }
+  ]
 }
 ];
 
@@ -630,7 +1006,7 @@ const LS = (() => {
 
   // ---------- Sessions ----------
   const cache = new Map();
-  function rawSessions() { return [...LS_STARTER.map(s => ({ ...s, builtin: true })), ...L().custom.map(s => ({ ...s, builtin: false }))]; }
+  function rawSessions() { return [...[...LS_STARTER].sort((a, b) => a.level.localeCompare(b.level)).map(s => ({ ...s, builtin: true })), ...L().custom.map(s => ({ ...s, builtin: false }))]; }
   function getSession(id) {
     const raw = rawSessions().find(s => s.id === id); if (!raw) return null;
     const key = id + "|" + (raw.updatedAt || 0);
