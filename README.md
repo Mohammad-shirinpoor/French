@@ -13,7 +13,7 @@ Open `index.html` in any modern browser (works offline; the online translation f
 - Chapter importer (paste or upload JSON); "Chapter 1 as example JSON" shows the format
 
 ## Content
-Chapter 1 (Présentations et usages, 3 parts) is built in. Lesson sentences, notes and exercises
+Chapters 1 to 5 (book pages 6–35, 15 parts) are built in. Lesson sentences, notes and exercises
 were written for this app on the book's topics; they are not copied from the book.
 
 ## Data format (for importing chapters)
