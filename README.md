@@ -24,7 +24,7 @@ transcripts. Words saved there go to the same Word Bank; listening sessions and 
 and are included in Save Backup, Load Backup and Gist sync. Voice recordings stay in memory only (not saved).
 
 ## Content
-Chapter 1 (Présentations et usages, 3 parts) is built in. Lesson sentences, notes and exercises
+All 25 chapters (book pages 6–173, 62 parts) are built in. Lesson sentences, notes and exercises
 were written for this app on the book's topics; they are not copied from the book.
 
 ## Data format (for importing chapters)
